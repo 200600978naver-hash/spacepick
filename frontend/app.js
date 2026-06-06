@@ -155,8 +155,8 @@ function HomePage({ navigate }) {
   return (
     <div>
       {/* 히어로 섹션 */}
-      <section className="gradient-bg text-white px-4 py-12 md:py-20">
-        <div className="max-w-6xl mx-auto text-center">
+      <section className="gradient-bg text-white px-4 py-12 md:py-20 relative overflow-hidden">
+        <div className="max-w-6xl mx-auto text-center relative z-10">
           <div className="inline-block bg-white/20 backdrop-blur px-4 py-1 rounded-full text-sm font-bold mb-4">
             🎉 베타 오픈 이벤트 진행 중
           </div>
@@ -184,6 +184,19 @@ function HomePage({ navigate }) {
             <span className="bg-white/20 backdrop-blur px-3 py-1 rounded-full">🏪 10대 도매몰</span>
             <span className="bg-white/20 backdrop-blur px-3 py-1 rounded-full">📦 쿠팡 로켓배송</span>
             <span className="bg-white/20 backdrop-blur px-3 py-1 rounded-full">💰 마진율 자동 계산</span>
+          </div>
+        </div>
+
+        {/* 쿠팡파트너스 고지 문구 - 우측 하단 고정 */}
+        <div className="max-w-6xl mx-auto mt-8 md:mt-10 px-2 relative z-10">
+          <div className="flex justify-center md:justify-end">
+            <div className="inline-flex items-start gap-2 bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-2.5 text-[11px] md:text-xs text-white/90 max-w-md shadow-lg">
+              <span className="text-base leading-none">ℹ️</span>
+              <span className="leading-snug">
+                <strong className="font-bold text-white">쿠팡파트너스 활동</strong>을 통해
+                일정액의 수수료를 제공받을 수 있습니다.
+              </span>
+            </div>
           </div>
         </div>
       </section>
